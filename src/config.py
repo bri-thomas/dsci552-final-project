@@ -1,20 +1,10 @@
-"""
-This file was created by AI
-config.py - every setting for the project lives here.
-"""
 from pathlib import Path
 
-# ---------------------------------------------------------------------------
-# Paths
-# ---------------------------------------------------------------------------
-# This file lives in "Final Project/src/config.py", so the project folder
-# ("Final Project") is two levels up. seg_train and seg_test sit inside it.
 PROJECT_DIR = Path(__file__).resolve().parent.parent
 TRAIN_DIR = PROJECT_DIR / "seg_train"
 TEST_DIR = PROJECT_DIR / "seg_test"
-OUTPUT_DIR = PROJECT_DIR / "outputs"        # plots, metrics, saved weights
+OUTPUT_DIR = PROJECT_DIR / "outputs"
 
-# Accept .jpg and .jpeg (the desert folder uses .jpeg) plus .png just in case.
 IMAGE_EXTENSIONS = {".jpg", ".jpeg", ".png"}
 
 # ---------------------------------------------------------------------------
